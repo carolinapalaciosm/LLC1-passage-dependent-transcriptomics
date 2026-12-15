@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "Analysis code for passage-dependent divergence in LLC1 cells"
+abstract: >-
+  R and ImageJ code for the comparison of low-passage and high-passage Lewis
+  lung carcinoma (LLC1) cells by RNA sequencing, quantitative morphology,
+  confocal organelle imaging, live-cell calcium measurements and a multiplex
+  immunoassay of conditioned medium.
+type: software
+license: MIT
+authors:
+  - family-names: Palacios-Montoya
+    given-names: Carolina
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Milán
+    given-names: Andrés Felipe
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Hernández
+    given-names: Verónica
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Rodríguez
+    given-names: Katalina G.
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Sepúlveda-Rivera
+    given-names: Jessica
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Narváez-Sánchez
+    given-names: Raúl
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+  - family-names: Giraldo
+    given-names: Marco Antonio
+    affiliation: "Biophysics Group, Institute of Physics, University of Antioquia, Medellín, Colombia"
+  - family-names: Carvalho
+    given-names: Robson Francisco
+    affiliation: "Department of Cellular and Molecular Biology, Institute of Biosciences, São Paulo State University (UNESP), Botucatu, Brazil"
+  - family-names: Fernández
+    given-names: Geysson Javier
+    affiliation: "Biology and Control of Infectious Diseases Group (BCEI), University of Antioquia, Medellín, Colombia"
+  - family-names: Calderón
+    given-names: Juan Carlos
+    affiliation: "Physiology and Biochemistry Research Group (PHYSIS), Faculty of Medicine, University of Antioquia, Medellín, Colombia"
+keywords:
+  - Lewis lung carcinoma
+  - cell passage
+  - RNA-seq
+  - cancer cachexia
+  - endoplasmic reticulum
+  - leukaemia inhibitory factor
+repository-code: "https://github.com/USUARIO/LLC1-passage-transcriptomics"
+preferred-citation:
+  type: article
+  title: "Passage-Dependent Functional and Structural Divergence in Lewis Lung Carcinoma Cells: Implications for Cancer Cachexia Models"
+  journal: "Journal of Cachexia, Sarcopenia and Muscle"
+  year: 2026
+  status: submitted
+  authors:
+    - family-names: Palacios-Montoya
+      given-names: Carolina
+    - family-names: Calderón
+      given-names: Juan Carlos
