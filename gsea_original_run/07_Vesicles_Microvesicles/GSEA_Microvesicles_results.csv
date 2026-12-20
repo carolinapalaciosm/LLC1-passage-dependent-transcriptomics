@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Microvesicles",0.891402714932127,0.891402714932127,0.0124990775495845,-0.242874405753012,-0.67428006407715,19,"18806;27410;215705;18805;19334;216456;432516","Pld2;Abca3;Arrdc1;Pld1;Rab22a;Gls2;Myo1a","Enriched in Low",19

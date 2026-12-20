@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Receptors_Shed",9.47563030154389e-05,9.47563030154389e-05,0.538434096309916,-0.790776413911794,-2.06790875179877,15,"21936;16194;21813;20359;20353;16177;20360;16155;171463;18414;21814;16195;18595;13642","Tnfrsf18;Il6ra;Tgfbr2;Sema6b;Sema4c;Il1r1;Sema6c;Il10rb;Il17rd;Osmr;Tgfbr3;Il6st;Pdgfra;Efnb2","Enriched in Low",15

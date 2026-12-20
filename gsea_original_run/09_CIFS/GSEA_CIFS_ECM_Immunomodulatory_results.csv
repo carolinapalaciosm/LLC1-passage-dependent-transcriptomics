@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"ECM_Immunomodulatory",7.00455145910835e-10,7.00455145910835e-10,0.801215574617779,-0.928348467650397,-2.37694268169379,14,"17022;13179;16819;17174;12266;12759;101401;21826;15530;232371;14268;17387;50908;21825","Lum;Dcn;Lcn2;Masp1;C3;Clu;Adamts9;Thbs2;Hspg2;C1rl;Fn1;Mmp14;C1s1;Thbs1","Enriched in Low",15

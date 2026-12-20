@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Redox_DAMPs",0.0367609254498715,0.0367609254498715,0.119991298354729,0.568357862330734,1.58111100303991,13,"20197;15482;18477;16852;11758;11757;21672;20193;20194;13808","S100a3;Hspa1l;Prdx1;Lgals1;Prdx6;Prdx3;Prdx2;S100a1;S100a10;Eno3","Enriched in High",13

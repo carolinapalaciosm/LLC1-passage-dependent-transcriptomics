@@ -1,0 +1,14 @@
+"vesicle_category","DEG_status","n_genes","genes","mean_log2FC"
+"ESCRT","DE_low_FC",2,"Vps4a, Chmp2a",0.429
+"ESCRT","NS",25,"Chmp3, Chmp4b, Chmp2b, Pdcd6ip, Ubap1, Snf8, Hgs, Chmp5, Vps25, Tsg101, Sdcbp, Vps37b, Vta1, Mvb12b, Chmp1a, Stam, Vps37c, Ist1, Chmp1b, Chmp6, Vps4b, Chmp7, Brox, Vps37a, Stam2",0.1
+"ESCRT","UP",3,"Vps36, Vps28, Mvb12a",0.593
+"Exosomes","DOWN",2,"Ptpn23, Sdc4",-0.656
+"Exosomes","NS",16,"Rab11fip5, Gprc5a, Vamp3, Sdc1, Rab2b, Rab11a, Unc13d, Vamp2, Rab35, Vamp8, Cd34, Rab5a, Steap3, Atp13a2, Rab27b, Rab27a",-0.053
+"Exosomes","UP",1,"Cops5",0.529
+"Membrane_organizers","DOWN",1,"P2rx7",-0.835
+"Membrane_organizers","NS",8,"Cd82, Ano6, Cd63, Cd81, Xkr8, Capn1, Capn2, Cd151",-0.147
+"Membrane_organizers","UP",1,"Cd9",0.588
+"Microvesicles","DE_low_FC",1,"Cdc42",0.427
+"Microvesicles","DOWN",1,"Pld2",-0.801
+"Microvesicles","NS",17,"Abca3, Arrdc1, Gls, Rab22a, Rhoa, Pld1, Arf1, Gga2, Diaph3, Anxa2, Myo1a, Anxa1, Anxa5, Gga1, Tspan14, Smpd3, Arf6",-0.054
+"Other","NS",1,"Gls2",-0.266

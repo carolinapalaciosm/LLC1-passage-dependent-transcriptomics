@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Cytokines_Growth_Factors",0.000200669657117957,0.000200669657117957,0.518848077743792,-0.777920089357645,-2.03428900088843,15,"56811;20347;22411;18208;21810;13874;16068;19242;22422;14205;20312;57764","Dkk2;Sema3b;Wnt11;Ntn1;Tgfbi;Ereg;Il18bp;Ptn;Wnt7b;Vegfd;Cx3cl1;Ntn4","Enriched in Low",15

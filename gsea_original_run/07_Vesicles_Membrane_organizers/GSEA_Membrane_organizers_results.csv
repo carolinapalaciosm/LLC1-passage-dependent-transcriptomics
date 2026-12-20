@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Membrane_organizers",0.474339810662681,0.474339810662681,0.0228204242028808,-0.417495642471104,-0.989025094826659,10,"18439;12521","P2rx7;Cd82","Enriched in Low",14

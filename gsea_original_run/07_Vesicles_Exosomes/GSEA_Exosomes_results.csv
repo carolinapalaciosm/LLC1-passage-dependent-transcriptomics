@@ -1,0 +1,2 @@
+"pathway","pval","padj","log2err","ES","NES","size","leadingEdge","leadingEdge_SYMBOL","Direction","n_genes_mapped"
+"Exosomes",0.476673427991886,0.476673427991886,0.0217550959917255,-0.357990805904316,-0.993871967677267,19,"70450;104831;20971;22318;232431;52055;76338;77407","Unc13d;Ptpn23;Sdc4;Vamp2;Gprc5a;Rab11fip5;Rab2b;Rab35","Enriched in Low",25
