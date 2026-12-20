@@ -12,10 +12,15 @@ conditioned medium.
 > DOI to be added on acceptance.
 
 ## Data availability
-
 The raw sequencing reads and the gene-level count matrix are deposited in NCBI
-GEO under accession **GSE——— (to be added)**. This repository contains code only;
-no data files are tracked here.
+GEO under accession **GSE——— (to be added)**.
+
+This repository contains the analysis code and the gene set enrichment result
+tables cited in the manuscript (`gsea_original_run/`). The enrichment statistics
+reported in Figures 2D, 3D, 4D, 5F and 6C come from these tables; gene set
+membership changes between MSigDB releases, so they are provided to make those
+values verifiable without re-running the analysis. No other data files are
+tracked here.
 
 The analysis also uses measurements that are provided as supplementary datasets
 with the manuscript:
@@ -26,7 +31,7 @@ with the manuscript:
 | Confocal volume fractions | Supplementary Dataset S1 |
 | Morphology and confluence per field | Supplementary Dataset S1 |
 | Ca²⁺ recordings (Fluo-4, Rhod-2) | Supplementary Dataset S1 |
-| Multiplex immunoassay | Supplementary Dataset S2 |
+| Multiplex immunoassay | Supplementary Dataset S2 | GSEA result tables | `gsea_original_run/` in this repository |
 
 ## How to run
 
