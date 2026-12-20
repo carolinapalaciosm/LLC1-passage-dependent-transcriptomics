@@ -30,6 +30,8 @@ with the manuscript:
 
 ## How to run
 
+Scripts, Fiji macros, and software versions are in [`LLC1-passage-transcriptomics/`](LLC1-passage-transcriptomics/). The example below uses paths relative to the repository root once you have configured the input paths.
+
 Every script was written against a fixed folder layout on the original analysis
 machine, so **the paths at the top of each script must be edited before running**.
 Set them to the folder that holds the inputs listed above. Scripts are numbered in
@@ -37,9 +39,9 @@ execution order; steps 01 and 02 must run first because everything else reads th
 objects they write.
 
 ```r
-# install the packages listed in docs/software_versions.md, then
-source("R/01_deseq2_and_primary_gsea.R")
-source("R/02_reanalysis_gsea_leadingedge_secretome_LR.R")
+# install the packages listed in LLC1-passage-transcriptomics/docs/software_versions.md, then
+source("LLC1-passage-transcriptomics/R/01_deseq2_and_primary_gsea.R")
+source("LLC1-passage-transcriptomics/R/02_reanalysis_gsea_leadingedge_secretome_LR.R")
 # ... and so on
 ```
 
@@ -49,26 +51,26 @@ source("R/02_reanalysis_gsea_leadingedge_secretome_LR.R")
 
 | Script | Produces | Appears as |
 |---|---|---|
-| `R/01_deseq2_and_primary_gsea.R` | DESeq2 object, differential expression table, QC, PCA, volcano, first-round GSEA | Inputs for everything below |
-| `R/02_reanalysis_gsea_leadingedge_secretome_LR.R` | GO BP and Reactome GSEA ranked by the signed Wald statistic, leading-edge gene selection, expanded secretome catalogue, autocrine ligand–receptor analysis | Figures 2–5 enrichment panels, Figure S4 |
-| `R/03_figure1_differential_expression.R` | Heatmap of the top DEGs, PCA, ranked fold changes, functional classification | Figure 1 |
-| `R/04_figure6_signalling_panel.R` | Curated 58-gene panel heatmap and per-category GSEA lollipops | Figure 6A, 6C |
-| `R/05_figure7_cell_state.R` | Proliferation, quiescence and senescence signatures from named MSigDB gene sets | Figure 7 |
+| `LLC1-passage-transcriptomics/R/01_deseq2_and_primary_gsea.R` | DESeq2 object, differential expression table, QC, PCA, volcano, first-round GSEA | Inputs for everything below |
+| `LLC1-passage-transcriptomics/R/02_reanalysis_gsea_leadingedge_secretome_LR.R` | GO BP and Reactome GSEA ranked by the signed Wald statistic, leading-edge gene selection, expanded secretome catalogue, autocrine ligand–receptor analysis | Figures 2–5 enrichment panels, Figure S4 |
+| `LLC1-passage-transcriptomics/R/03_figure1_differential_expression.R` | Heatmap of the top DEGs, PCA, ranked fold changes, functional classification | Figure 1 |
+| `LLC1-passage-transcriptomics/R/04_figure6_signalling_panel.R` | Curated 58-gene panel heatmap and per-category GSEA lollipops | Figure 6A, 6C |
+| `LLC1-passage-transcriptomics/R/05_figure7_cell_state.R` | Proliferation, quiescence and senescence signatures from named MSigDB gene sets | Figure 7 |
 
 ### Imaging and assays
 
 | Script | Produces | Appears as |
 |---|---|---|
-| `R/06_morphology_confluence.R` | Adherent and rounded-cell area fractions, Welch's t-tests | Figure 2C, Figure S2B,C |
-| `R/imaging_and_assays/07_milliplex_extract_belysa.R` | Tidy workbook from the Belysa export: per-well concentrations, duplicate CVs, standard curves, controls | Dataset S2 |
-| `R/imaging_and_assays/08_milliplex_figure.R` | Five analytes on a broken ordinate with per-analyte limits of quantification | Figure 6B |
-| `R/imaging_and_assays/09_rhod2_statistics.R` | Rhod-2 integrated density, paired and unpaired tests, linear mixed model with cell as random effect | Figure 5D |
-| `R/imaging_and_assays/10_supplementary_tables_and_figures.R` | Supplementary Tables S1–S4, Dataset S1, Figures S2B,C, S4, S5 | Supporting Information |
-| `R/imaging_and_assays/11_statistics_dataset_S3.R` | Every comparison recomputed from raw data with assumption checks, Hedges' g and 95% CI, rank-biserial r, achieved power and minimum detectable effect | Dataset S3 |
+| `LLC1-passage-transcriptomics/R/06_morphology_confluence.R` | Adherent and rounded-cell area fractions, Welch's t-tests | Figure 2C, Figure S2B,C |
+| `LLC1-passage-transcriptomics/R/imaging_and_assays/07_milliplex_extract_belysa.R` | Tidy workbook from the Belysa export: per-well concentrations, duplicate CVs, standard curves, controls | Dataset S2 |
+| `LLC1-passage-transcriptomics/R/imaging_and_assays/08_milliplex_figure.R` | Five analytes on a broken ordinate with per-analyte limits of quantification | Figure 6B |
+| `LLC1-passage-transcriptomics/R/imaging_and_assays/09_rhod2_statistics.R` | Rhod-2 integrated density, paired and unpaired tests, linear mixed model with cell as random effect | Figure 5D |
+| `LLC1-passage-transcriptomics/R/imaging_and_assays/10_supplementary_tables_and_figures.R` | Supplementary Tables S1–S4, Dataset S1, Figures S2B,C, S4, S5 | Supporting Information |
+| `LLC1-passage-transcriptomics/R/imaging_and_assays/11_statistics_dataset_S3.R` | Every comparison recomputed from raw data with assumption checks, Hedges' g and 95% CI, rank-biserial r, achieved power and minimum detectable effect | Dataset S3 |
 
 ### Fiji macros
 
-`fiji/` holds the ImageJ macros used for the morphological quantification:
+`LLC1-passage-transcriptomics/fiji/` holds the ImageJ macros used for the morphological quantification:
 total confluence per field, classification of rounded versus adherent cells, and
 the combined manual workflow. They are run inside Fiji, not from R.
 
@@ -96,7 +98,7 @@ the combined manual workflow. They are run inside Fiji, not from R.
 
 ## Reproducibility
 
-`docs/software_versions.md` lists the R version, the package versions and the
+`LLC1-passage-transcriptomics/docs/software_versions.md` lists the R version, the package versions and the
 external software used. Note that `msigdbr` gene set contents change between
 releases, so GSEA results are tied to the version recorded there.
 
